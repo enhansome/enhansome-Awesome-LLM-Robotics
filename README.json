@@ -92,11 +92,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2025,
+            "last_commit": "2026-11-30T23:25:38Z",
+            "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39591,
+            "stars": 39613,
             "topics": [
               "ai",
               "machine-learning",
@@ -121,7 +121,7 @@
             "open_issues": 148,
             "owner": "joonspk-research",
             "repo": "generative_agents",
-            "stars": 22436,
+            "stars": 22441,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -142,7 +142,7 @@
             "open_issues": 23,
             "owner": "google-research",
             "repo": "robotics_transformer",
-            "stars": 1739,
+            "stars": 1738,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -163,7 +163,7 @@
             "open_issues": 6,
             "owner": "Genesis-Embodied-AI",
             "repo": "RoboGen",
-            "stars": 1232,
+            "stars": 1234,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -252,7 +252,7 @@
             "open_issues": 0,
             "owner": "OpenGVLab",
             "repo": "Instruct2Act",
-            "stars": 377,
+            "stars": 376,
             "topics": [
               "chatgpt",
               "clip",
@@ -305,7 +305,7 @@
             "open_issues": 0,
             "owner": "NVlabs",
             "repo": "RoboSpatial",
-            "stars": 157,
+            "stars": 158,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -971,7 +971,7 @@
             "id": 924105199,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-15T12:10:47Z",
+            "last_commit": "2026-11-30T12:43:31Z",
             "open_issues": 12,
             "owner": "BasisResearch",
             "repo": "predicators",
@@ -992,7 +992,7 @@
             "id": 924105199,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-15T12:10:47Z",
+            "last_commit": "2026-11-30T12:43:31Z",
             "open_issues": 12,
             "owner": "BasisResearch",
             "repo": "predicators",
@@ -1013,7 +1013,7 @@
             "id": 924105199,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-15T12:10:47Z",
+            "last_commit": "2026-11-30T12:43:31Z",
             "open_issues": 12,
             "owner": "BasisResearch",
             "repo": "predicators",
@@ -1250,11 +1250,11 @@
             "id": 748713144,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T21:10:11Z",
-            "open_issues": 1075,
+            "last_commit": "2026-12-01T03:41:40Z",
+            "open_issues": 1074,
             "owner": "huggingface",
             "repo": "lerobot",
-            "stars": 29157,
+            "stars": 29180,
             "topics": []
           },
           "first_seen": "2026-10-29T21:00:08.907Z"
@@ -1275,7 +1275,7 @@
             "open_issues": 7,
             "owner": "MineDojo",
             "repo": "Voyager",
-            "stars": 7348,
+            "stars": 7352,
             "topics": [
               "embodied-learning",
               "large-language-models",
@@ -1301,7 +1301,7 @@
             "open_issues": 55,
             "owner": "X-Square-Robot",
             "repo": "wall-x",
-            "stars": 1360,
+            "stars": 1366,
             "topics": []
           },
           "first_seen": "2026-10-29T21:00:08.907Z"
@@ -1376,7 +1376,7 @@
             "open_issues": 18,
             "owner": "peract",
             "repo": "peract",
-            "stars": 496,
+            "stars": 495,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -1611,7 +1611,7 @@
             "open_issues": 0,
             "owner": "NVlabs",
             "repo": "RoboSpatial",
-            "stars": 157,
+            "stars": 158,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -1977,7 +1977,7 @@
             "open_issues": 16,
             "owner": "vlmaps",
             "repo": "vlmaps",
-            "stars": 736,
+            "stars": 738,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -1998,7 +1998,7 @@
             "open_issues": 2,
             "owner": "YicongHong",
             "repo": "Recurrent-VLN-BERT",
-            "stars": 211,
+            "stars": 210,
             "topics": [
               "bert",
               "cvpr-oral",
@@ -2027,7 +2027,7 @@
             "open_issues": 0,
             "owner": "NVlabs",
             "repo": "RoboSpatial",
-            "stars": 157,
+            "stars": 158,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -2160,10 +2160,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T16:25:35Z",
-            "open_issues": 162,
+            "open_issues": 164,
             "owner": "Genesis-Embodied-AI",
             "repo": "genesis-world",
-            "stars": 30334,
+            "stars": 30341,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -2184,7 +2184,7 @@
             "open_issues": 270,
             "owner": "facebookresearch",
             "repo": "habitat-sim",
-            "stars": 3846,
+            "stars": 3844,
             "topics": [
               "ai",
               "computer-vision",
@@ -2209,10 +2209,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-04T16:38:18Z",
-            "open_issues": 172,
+            "open_issues": 175,
             "owner": "mani-skill",
             "repo": "ManiSkill",
-            "stars": 3559,
+            "stars": 3561,
             "topics": [
               "embodied-ai",
               "reinforcement-learning",
@@ -2240,7 +2240,7 @@
             "open_issues": 82,
             "owner": "MineDojo",
             "repo": "MineDojo",
-            "stars": 2286,
+            "stars": 2285,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -2257,11 +2257,11 @@
             "id": 439439857,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T04:55:22Z",
-            "open_issues": 315,
+            "last_commit": "2026-12-01T00:31:29Z",
+            "open_issues": 314,
             "owner": "StanfordVL",
             "repo": "BEHAVIOR-1K",
-            "stars": 1813,
+            "stars": 1815,
             "topics": [
               "benchmark",
               "embodied-ai",
@@ -2287,7 +2287,7 @@
             "open_issues": 139,
             "owner": "StanfordVL",
             "repo": "iGibson",
-            "stars": 820,
+            "stars": 819,
             "topics": [
               "3d-scenes",
               "robot-simulator",
@@ -2391,7 +2391,7 @@
             "open_issues": 8,
             "owner": "arnold-benchmark",
             "repo": "arnold",
-            "stars": 187,
+            "stars": 186,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:46.763Z"
@@ -2540,11 +2540,11 @@
             "id": 1216947831,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:04:38Z",
-            "open_issues": 195,
+            "last_commit": "2026-11-30T14:41:20Z",
+            "open_issues": 193,
             "owner": "verl-project",
             "repo": "verl-omni",
-            "stars": 1607,
+            "stars": 1622,
             "topics": [
               "diffusion-models",
               "flow-matching",
@@ -2571,7 +2571,7 @@
             "id": 1257863851,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T14:22:23Z",
+            "last_commit": "2026-11-30T17:05:28Z",
             "open_issues": 2,
             "owner": "provael",
             "repo": "provael",
@@ -2606,7 +2606,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:38:05.636Z",
+    "last_updated": "2026-12-01T06:41:19.869Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive list of papers using large language/multi-modal models for Robotics/RL, including papers, codes, and related websites",
